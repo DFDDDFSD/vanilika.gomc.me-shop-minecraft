@@ -1,0 +1,24 @@
+name: VanilikaShop
+version: '1.0.0'
+main: ru.vanilika.shop.VanilikaShop
+api-version: '1.21'
+description: Магазин Vanilika - покупка, продажа, динамические цены
+depend: [Vault]
+loadbefore: [Essentials]
+commands:
+  shop:
+    description: Магазин Vanilika
+    usage: /shop [категория]
+    aliases: [market, vshop]
+  sell:
+    description: Продать предметы
+    usage: /sell <hand|all>
+  worth:
+    description: Цена предмета в руке
+permissions:
+  vanilikashop.use:
+    description: Покупать и продавать
+    default: true
+  vanilikashop.admin:
+    description: Перезагрузка и изменение цен
+    default: op
